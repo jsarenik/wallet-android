@@ -171,9 +171,6 @@
     <string name="no_exchange_available">Hesab üçün Mübadilə əlçatan deyil</string>
     <string name="no_gift_cards_linked">Mağazaların kataloqunu kəşf edərək və ya Sifarişlərinizin statusunu yoxlayaraq başlayın.</string>
     <string name="no_purchased_gift_card">HƏLƏ HEÇ BİR HƏDİYYƏ\nKARTI ALMAMISINIZ</string>
-    <string name="partner_fiopresale">FIO Ünvan Presale</string>
-    <string name="partner_fiopresale_info"/>
-    <string name="partner_fiopresale_short">Daha yaxşı blockchain təcrübəsinə açarınız</string>
     <string name="partner_more_info"><u>Məxfiliyiniz bizim üçün ən yüksək prioritetdir</u></string>
     <string name="partner_more_info_text">
         Mycelium ən etibarlı və faydalı mobil bitcoin pul kisələrindən biridir.<br />
@@ -264,7 +261,7 @@ Hər %1$s tranzaksiyası etdikdə bitcoin olan istənilən hesabdan miner\'in ko
     <string name="vip_code_limits_description">İndi istənilən məbləği swap edə bilərsiniz.</string>
     <string name="vip_code_limits_title">Limitsiz</string>
     <string name="vip_code_privacy_related_notice">Və artıq xəbərdar olmalı olduğunuz ÇOX VACİB məxfiliklə bağlı bir məsələ.</string>
-    <string name="vip_code_who_can_get">Mycelium token sahibləri\nSU7 Max giveaway iştirakçıları\nŞəxsi dəvət alan sədaqətli\nMyceIium istifadəçiləri</string>
+    <string name="vip_code_who_can_get">Mycelium token sahibləri\nSU7 Max giveaway iştirakçıları\nŞəxsi dəvət alan sədaqətli\nMycelium istifadəçiləri</string>
     <string name="vip_code_who_can_get_title">VIP statusu üçün kim uyğundur</string>
     <string name="vip_exchange_expired_title">VIP SWAP əlçatan deyil</string>
     <string name="vip_exchange_status_expired_alert_message">VIP statusunuz bitmişdir, indi adi (qeyri-VIP) dərəcələr tətbiq olunur.</string>

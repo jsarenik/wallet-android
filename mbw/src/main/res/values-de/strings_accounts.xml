@@ -12,7 +12,6 @@
     <string name="clipboard">Zwischenablage</string>
     <string name="enter_wordlist">Wortliste eingeben</string>
     <string name="hd_account">Bitcoin HD-Konto hinzufügen</string>
-    <string name="btcvault_hd_account">Bitcoin Vault HD-Konto hinzufügen</string>
     <string name="private_key_deleted">Privater Schlüssel gelöscht.</string>
     <string name="account_deleted">Konto gelöscht.</string>
     <string name="export">Kontoschlüssel exportieren</string>
@@ -80,7 +79,6 @@
     <string name="archiving_account_title">Konto wird archiviert</string>
     <string name="hd_account_creation_started">Neues HD-Bitcoin-Konto wird erstellt…</string>
     <string name="eth_account_creation_started">Neues ETH-Konto wird erstellt…</string>
-    <string name="btcv_account_creation_started">Neues BTCV-Konto wird erstellt…</string>
     <string name="erc20_account_creation_started">Neues ERC-20-Konto wird erstellt…</string>
     <string name="importing_master_seed_from_wordlist">Master Seed wird berechnet…</string>
     <string name="start_word_list_verification">Überprüfung starten</string>
@@ -186,8 +184,6 @@
     <string name="bch_accounts_not_found"><![CDATA[Wir haben keine Bitcoin <font color="#f08c18">Cash</font> auf Ihren BTC-Konten gefunden.<br>Wir überwachen Ihre BTC-Konten kontinuierlich und informieren Sie, wenn Bitcoin <font color="#f08c18">Cash</font> gefunden wird.]]></string>
     <string name="bch_accounts_found"><![CDATA[Wir haben %1$s Bitcoin <font color="#f08c18">Cash</font> auf Ihren BTC-Konten gefunden.<br><br>%2$d entsprechendes Bitcoin <font color="#f08c18">Cash</font>-Konto wurde erstellt.\nDas Bitcoin <font color="#f08c18">Cash</font>-Guthaben kann auf der Registerkarte "Konten" überprüft werden.<br><br>Jetzt können Sie zur Registerkarte "Balance" Ihrer Bitcoin <font color="#f08c18">Cash</font>-Konten gehen und es sofort in BTC umwandeln.]]></string>
     <string name="hd_account_bch">Bitcoin Cash HD-Konto hinzufügen</string>
-    <string name="create_fio_legacy_presale_account">FIO-Legacy-Konto erstellen</string>
-    <string name="new_fio_legacy_presale_account_desc">Erstellen Sie ein FIO-Legacy-Konto NUR, wenn Sie während des FIO-Vorverkaufs eine FIO-Domain gekauft haben.</string>
     <string name="no_spendable_accounts">Keine ausgabefähigen Konten</string>
     <string name="import_xpub_should_xpriv">Nur ausgabefähige Konten mit digitalen Vermögenswerten werden für Kontenebene 0 unterstützt. Bitte verwenden Sie xpriv anstelle von xpub</string>
     <string name="single_address_account">Einzeladressenkonto</string>
@@ -206,11 +202,9 @@
     <string name="hardware_account_create">Neues Hardware-Wallet-Konto wird erstellt</string>
     <string name="account_gap">Konto-Lücke</string>
     <string name="hd_eth_account">Ethereum-Konto hinzufügen</string>
-    <string name="hd_fio_account">FIO-Konto hinzufügen</string>
     <string name="single_eth_account">Sie können nur ein Ethereum-Konto haben.</string>
     <string name="payment_uri_wrong_account_erc20">Wählen Sie das %s-Konto aus, um die Zahlungs-URI zu lesen</string>
     <string name="payment_uri_wrong_account_eth">Wählen Sie ein Ethereum-Konto aus, um die Zahlungs-URI zu lesen</string>
-    <string name="export_fio_public_key_title">FIO-öffentlichen Schlüssel exportieren</string>
     <string name="select_account_to_pay_with">Wählen Sie ein Konto zur Bezahlung aus:</string>
     <string name="accounts">Konten</string>
     <string name="you_dont_have_btc_or_eth_accounts_with_funds">Sie haben keine BTC- oder ETH-Konten mit Guthaben.\nBitte füllen Sie ein beliebiges BTC- oder ETH-Konto auf und versuchen Sie es erneut.</string>
@@ -236,21 +230,16 @@
     <string name="add_selfie">Selfie hinzufügen</string>
     <string name="backup_code_will_be_the_font_only">Der Backup-Code ist die <font color="#CE3C4E">einzige Möglichkeit, sich in Ihr Konto einzuloggen</font>, falls Ihr Telefon nicht verfügbar ist</string>
     <string name="backup_not_generated">Backup-Code wurde nicht generiert</string>
-    <string name="base_label_fio_account_legacy">FIO Legacy-Konto</string>
     <string name="cant_disable_active_account">Sie können kein aktives Konto deaktivieren</string>
-    <string name="connect_accounts">Speichern</string>
-    <string name="create_fio_account">FIO-Konto erstellen</string>
     <string name="create_new_account">Neues ETH-Konto hinzufügen</string>
     <string name="delete_private_key_checkbox">Den privaten Schlüssel löschen, wodurch das Konto schreibgeschützt wird.</string>
     <string name="list_added_tokens_new_account">ERC-20-Tokens auf neuem Konto</string>
-    <string name="master_seed_not_configured">Master Seed ist nicht konfiguriert</string>
     <string name="no_account_yet_register">Noch kein Konto? <font color="#F2E868">Registrieren</font></string>
     <string name="password">Passwort</string>
     <string name="please_add_your_bequant_account_to_your_google_authenticator_app_by_manually_entering_the_codes_below_into_the_authenticator_app">Bitte fügen Sie Ihr Bequant-Konto zu Ihrer Google Authenticator-App hinzu, indem Sie die untenstehenden Codes manuell in die Authenticator-App eingeben.</string>
     <string name="secure_your_account">Sichern Sie Ihr Konto</string>
     <string name="select_eth_account_to_erc20">Wählen Sie ein ETH-Konto zum Speichern Ihrer ERC-20-Tokens</string>
     <string name="select_eth_account_to_erc20_subtext">ERC-20-Tokens existieren auf ETH-Konten und benötigen ETH für Transaktionen.\nEin einzelnes ETH-Konto kann unbegrenzt viele Arten von ERC-20-Tokens speichern – einer pro Typ pro ETH-Konto.</string>
-    <string name="select_name_to_associate_read_only_account">Mit diesem FIO-Namen verbundene Konten. Es kann <b>nur ein</b> Konto pro Kryptowährung mit <b>einem</b> FIO-Namen verbunden werden.</string>
     <string name="select_token_new_account">ERC-20-Tokens zu neuem ETH-Konto hinzufügen</string>
     <string name="set_up_2fa_to_secure_your_account">Richten Sie 2FA ein, um Ihr Konto zu schützen</string>
     <string name="your_account_was_verified_sucessfully">Ihr Konto wurde erfolgreich verifiziert.</string>

@@ -183,9 +183,6 @@
     <string name="no_exchange_available">Tidak ada Exchange yang tersedia untuk Akun</string>
     <string name="no_gift_cards_linked">Mulai dengan menjelajahi katalog toko atau periksa status Pesanan Anda.</string>
     <string name="no_purchased_gift_card">ANDA BELUM MEMBELI\nGIFT CARD APA PUN</string>
-    <string name="partner_fiopresale">FIO Address Presale</string>
-    <string name="partner_fiopresale_info"/>
-    <string name="partner_fiopresale_short">Kunci Anda untuk pengalaman blockchain yang lebih baik</string>
     <string name="partner_more_info"><u>Privasi Anda adalah prioritas utama kami</u></string>
     <string name="partner_more_info_text">
         Mycelium adalah salah satu wallet bitcoin mobile yang paling tepercaya dan berguna.<br />
@@ -266,7 +263,7 @@ Anda dapat menambahkan miner\'s fee dari akun mana pun dengan bitcoin setiap kal
     <string name="vip_code_limits_description">Anda dapat melakukan swap dengan jumlah berapa pun sekarang.</string>
     <string name="vip_code_limits_title">Tanpa batas</string>
     <string name="vip_code_privacy_related_notice">Dan satu hal SANGAT PENTING terkait privasi yang sudah harus Anda ketahui.</string>
-    <string name="vip_code_who_can_get">Pemegang token Mycelium\nPeserta giveaway SU7 Max\nPengguna setia MyceIium yang menerima undangan\npribadi</string>
+    <string name="vip_code_who_can_get">Pemegang token Mycelium\nPeserta giveaway SU7 Max\nPengguna setia Mycelium yang menerima undangan\npribadi</string>
     <string name="vip_code_who_can_get_title">Siapa yang berhak mendapatkan status VIP</string>
     <string name="vip_exchange_expired_title">VIP SWAP tidak tersedia</string>
     <string name="vip_exchange_status_expired_alert_message">Status VIP Anda telah kedaluwarsa, sehingga tarif reguler (non-VIP) sekarang berlaku.</string>

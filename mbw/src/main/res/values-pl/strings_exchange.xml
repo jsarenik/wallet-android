@@ -181,9 +181,6 @@
     <string name="no_exchange_available">Brak dostępnej wymiany dla konta</string>
     <string name="no_gift_cards_linked">Zacznij od przeglądania katalogu sklepów lub sprawdź status swoich zamówień.</string>
     <string name="no_purchased_gift_card">NIE ZAKUPIŁEŚ JESZCZE\nŻADNEJ KARTY PODARUNKOWEJ</string>
-    <string name="partner_fiopresale">FIO Address Presale</string>
-    <string name="partner_fiopresale_info"/>
-    <string name="partner_fiopresale_short">Twój klucz do lepszego doświadczenia z blockchainem</string>
     <string name="partner_more_info"><u>Twoja prywatność jest naszym priorytetem</u></string>
     <string name="partner_more_info_text">
         Mycelium jest jednym z najbardziej zaufanych i użytecznych mobilnych portfeli bitcoin.<br />
@@ -264,7 +261,7 @@ Możesz albo dodać prowizję dla górników z dowolnego konta z bitcoinami za k
     <string name="vip_code_limits_description">Możesz teraz wymieniać dowolne kwoty.</string>
     <string name="vip_code_limits_title">Brak limitów</string>
     <string name="vip_code_privacy_related_notice">I jedna BARDZO WAŻNA rzecz związana z prywatnością, o której powinieneś już wiedzieć.</string>
-    <string name="vip_code_who_can_get">Posiadacze tokenów Mycelium\nUczestnicy konkursu SU7 Max\nLojalni użytkownicy MyceIium, którzy otrzymali osobiste\nzaproszenie</string>
+    <string name="vip_code_who_can_get">Posiadacze tokenów Mycelium\nUczestnicy konkursu SU7 Max\nLojalni użytkownicy Mycelium, którzy otrzymali osobiste\nzaproszenie</string>
     <string name="vip_code_who_can_get_title">Kto kwalifikuje się do statusu VIP</string>
     <string name="vip_exchange_expired_title">Wymiana VIP jest niedostępna</string>
     <string name="vip_exchange_status_expired_alert_message">Twój status VIP wygasł, więc obowiązują teraz standardowe (nie-VIP) stawki.</string>
